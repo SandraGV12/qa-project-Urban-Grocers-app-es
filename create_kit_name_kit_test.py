@@ -59,7 +59,8 @@ def test_7_kit_name_with_numbers_string():
 
 #Prueba 8
 def test_8_kit_name_without_body():
-    current_kit_body = get_kit_body()
+    current_kit_body = data.kit_body.copy()
+    current_kit_body.pop("name")
     negative_assert(current_kit_body)
 
 #Prueba 9
